@@ -1,5 +1,7 @@
 # Alder Kitchens
 
+[**Open the live demo ↗**](https://djordje3002.github.io/AlderKitchens/)
+
 **An interactive kitchen design studio for Perth, Western Australia.** Explore an oak kitchen from the first watercolour sketch to the finished room, try three different island layouts in 3D and take a renovation brief away with you.
 
 ![Claremont kitchen with oak joinery, woven stools and brass tapware](perth.webp)

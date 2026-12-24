@@ -55,7 +55,7 @@ function playIntro() {
   intro.querySelector('.brand').animate([{opacity:0,transform:'translateY(18px)'},{offset:.17,opacity:1,transform:'none'},{offset:.5,opacity:1,transform:'none'},{offset:.69,opacity:0,transform:'scale(1.08)'},{opacity:0}],opts);
   intro.animate([{backgroundColor:'#28150f'},{offset:.60,backgroundColor:'#28150f'},{offset:.68,backgroundColor:'transparent'},{backgroundColor:'transparent'}],opts);
   intro.animate([{opacity:1},{offset:.97,opacity:1},{opacity:0}],opts).onfinish=()=>{entrances=[];stopIntro()};
-  entrances=$('.hero>*:not(#panorama), header, #panorama span').map((el,i)=>el.animate([{opacity:0,transform:'translateY(18px)'},{opacity:1,transform:'none'}],{duration:520,delay:1850+i*65,easing:ease,fill:'backwards'}));
+  entrances=$$('.hero>*:not(#panorama), header, #panorama span').map((el,i)=>el.animate([{opacity:0,transform:'translateY(18px)'},{opacity:1,transform:'none'}],{duration:520,delay:1850+i*65,easing:ease,fill:'backwards'}));
 }
 intro.onclick=stopIntro;
 addEventListener('keydown',e=>{if(e.key==='Escape'||e.key==='Tab')stopIntro()});
