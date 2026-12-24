@@ -4,6 +4,8 @@
 
 **An interactive kitchen design studio for Perth, Western Australia.** Explore an oak kitchen from the first watercolour sketch to the finished room, try three different island layouts in 3D and take a renovation brief away with you.
 
+![Desktop homepage with the three-panel kitchen panorama](https://github.com/user-attachments/assets/f9ef4056-6420-4965-8115-35b3919937f6)
+
 ![Claremont kitchen with oak joinery, woven stools and brass tapware](perth.webp)
 
 This is a front-end design study inspired by the Alder Kitchens concept shown by [Arcline Solutions](https://www.instagram.com/arcline_solutions/). The implementation, vector artwork, 3D scene and generated interior images were created for this project. It is an independent demo. The projects, designers, contact information, pricing bands and reviews are illustrative.
@@ -30,6 +32,8 @@ Swipe through projects or use the arrows and dots. Select the centre image to re
 | Pocket doors keep the espresso setup close at hand. | Open shelves and a second work surface make space for baking. |
 
 ### 04 — One kitchen, three ways
+
+![Interactive 3D kitchen and first planning question](https://github.com/user-attachments/assets/fa57577a-0ed2-45db-b967-42ed832584a6)
 
 The miniature room is built in JavaScript from Three.js meshes. Drag across it to orbit the camera. The near walls lower as the room turns, keeping the island in sight. Select the centre rotation label to return to the starting angle.
 
