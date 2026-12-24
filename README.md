@@ -1,20 +1,22 @@
-# Alder Kitchens
+# Orlo Kitchens
 
 [**Open the live demo ↗**](https://djordje3002.github.io/AlderKitchens/)
 
 **An interactive kitchen design studio for Perth, Western Australia.** Explore an oak kitchen from the first watercolour sketch to the finished room, try three different island layouts in 3D and take a renovation brief away with you.
 
-![Desktop homepage with the three-panel kitchen panorama](https://github.com/user-attachments/assets/f9ef4056-6420-4965-8115-35b3919937f6)
+![Courtyard House, a green and walnut kitchen overlooking the garden](courtyard.webp)
 
 ![Claremont kitchen with oak joinery, woven stools and brass tapware](perth.webp)
 
-This is a front-end design study inspired by the Alder Kitchens concept shown by [Arcline Solutions](https://www.instagram.com/arcline_solutions/). The implementation, vector artwork, 3D scene and generated interior images were created for this project. It is an independent demo. The projects, designers, contact information, pricing bands and reviews are illustrative.
+Orlo is an independent front-end design study. A folded geometric mark, deep green joinery and citron accents tie the interface to the rooms. Projects, designers, reviews, contact details and pricing bands are illustrative. The project keeps its original GitHub address so existing links continue to work.
 
 ## Walk through the site
 
-### 01 — A room in three frames
+### 01 — Courtyard House
 
-Three rounded windows open onto a single panorama. They meet to form a full-screen photograph, then settle into the service links. Each mask is measured against the final layout at playback time. Select **Replay intro** beneath the photo to watch again, or click during the sequence to skip it.
+Two angled panels part along the edges of the Orlo mark. Use the arrow buttons or swipe through four full-screen photographs, then select a project title to open its story. The footer replays the intro.
+
+Start a brief from the opening bar. Choose any combination of project type, cabinet finish and budget. The planner carries these choices forward and skips those questions. You can also leave the fields empty and begin with **Plan in 3D**.
 
 ### 02 — From first sketch to first breakfast
 
@@ -33,7 +35,6 @@ Swipe through projects or use the arrows and dots. Select the centre image to re
 
 ### 04 — One kitchen, three ways
 
-![Interactive 3D kitchen and first planning question](https://github.com/user-attachments/assets/fa57577a-0ed2-45db-b967-42ed832584a6)
 
 The miniature room is built in JavaScript from Three.js meshes. Drag across it to orbit the camera. The near walls lower as the room turns, keeping the island in sight. Select the centre rotation label to return to the starting angle.
 
@@ -43,7 +44,9 @@ The miniature room is built in JavaScript from Three.js meshes. Drag across it t
 | Prep space | The stools give way to deep drawers, a wider worktop and a cutting board. |
 | Storage | Open island shelves and a tall pantry appear. |
 
-**Start my own plan** moves the same scene into the questionnaire. Choose a room size, priority and finish to update the model. Add a budget, timing and decision maker, then save the result as a plain-text file.
+**Start my own plan** moves the same scene into the questionnaire. Choose a room size, priority and finish to update the model. Choose natural oak, soft sage, dark walnut or forest green. Three sizes, three layouts and four finishes give 36 visual combinations. Add a budget, timing and decision maker. Contact details are optional.
+
+Click any answer in the final summary to edit it. Rotate the model and choose **Download design brief** for a self-contained HTML document with a snapshot of the current view. Open the document in a browser to print it or save a PDF.
 
 ![Close detail of the curved stone benchtop and timber island](stone.webp)
 
@@ -70,10 +73,10 @@ Open [localhost on port 8080](http://127.0.0.1:8080). Any static host can serve 
 | [site.js](site.js) | Intro choreography, scroll reveals, gallery, local project data and brief export |
 | [kitchen.js](kitchen.js) | Procedural geometry, camera control, cutaway walls, light and shadows |
 | [three.min.js](three.min.js) | Local browser bundle of Three.js r188, loaded near the planner or on demand |
-| [alder.svg](alder.svg) and [grain.svg](grain.svg) | Arch mark and linework |
-| [ARTWORK.md](ARTWORK.md) | Generation prompts for the six WebP images |
+| [orlo.svg](orlo.svg) and [grain.svg](grain.svg) | Folded mark and linework |
+| [ARTWORK.md](ARTWORK.md) | Generation prompts for the seven WebP images |
 
-The renderer pauses when the model is offscreen or stationary. Pixel density is capped at 2×. Browsers without WebGL 2 show a photo preview and retain the questionnaire. Instrument Serif, DM Sans and Caveat load from Google Fonts when available, with system fallbacks.
+The renderer pauses when the model is offscreen or stationary. Pixel density is capped at 2×. Browsers without WebGL 2 show a photo preview and retain the questionnaire. Manrope is bundled locally. Instrument Serif and Caveat load from Google Fonts when available, with system fallbacks.
 
 ## Keyboard and motion
 
@@ -88,8 +91,8 @@ The renderer pauses when the model is offscreen or stationary. Pixel density is 
 3. Adjust the colour tokens in [style.css](style.css) and replace the SVG mark to adapt the brand.
 4. Test desktop, touch, keyboard, reduced-motion and WebGL fallback paths after changing the experience.
 
-**Privacy and bookings** — The form creates a text file in the browser. No enquiry is transmitted or stored on a server. The download includes the contact information entered. A real booking service needs a configured endpoint, server-side validation, a privacy notice and a verified delivery flow.
+**Privacy and bookings** — The form creates an HTML document in the browser. No enquiry is transmitted or stored on a server. The download includes the contact information entered. A real booking service needs a configured endpoint, server-side validation, a privacy notice and a verified delivery flow.
 
 ## Credits
 
-Three.js is distributed under the [MIT licence](THREE-LICENSE.txt). The reference recording and its audio are excluded from this repository.
+The quick-start selectors and portable design brief adapt ideas from [Vela3D](https://github.com/Djordje3002/Vela3D). The sketch presentation was inspired by the kitchen studio reference from Arcline Solutions. Manrope is distributed under the [SIL Open Font License](Manrope-LICENSE.txt). Three.js is distributed under the [MIT licence](THREE-LICENSE.txt). The reference recording and its audio are excluded from this repository.
