@@ -1,0 +1,89 @@
+# Alder Kitchens
+
+**An interactive kitchen design studio for Perth, Western Australia.** Explore an oak kitchen from the first watercolour sketch to the finished room, try three different island layouts in 3D and take a renovation brief away with you.
+
+![Claremont kitchen with oak joinery, woven stools and brass tapware](perth.webp)
+
+This is a front-end design study inspired by the Alder Kitchens concept shown by [Arcline Solutions](https://www.instagram.com/arcline_solutions/). The implementation, vector artwork, 3D scene and generated interior images were created for this project. It is an independent demo. The projects, designers, contact information, pricing bands and reviews are illustrative.
+
+## Walk through the site
+
+### 01 — A room in three frames
+
+Three rounded windows open onto a single panorama. They meet to form a full-screen photograph, then settle into the service links. Each mask is measured against the final layout at playback time. Select **Replay intro** beneath the photo to watch again, or click during the sequence to skip it.
+
+### 02 — From first sketch to first breakfast
+
+A pair of overlapping prints shows the design and the finished room. Switch between **Design & build**, **Cabinetry** and **Pantries** to see different finishes and open the scope of each service.
+
+![Ink and watercolour concept for the kitchen above](sketch.webp)
+
+### 03 — Explore the details
+
+Swipe through projects or use the arrows and dots. Select the centre image to read the design story, then start a brief for that type of work. The illustrated Perth map offers another way into the same projects through Claremont, Cottesloe and Kalamunda.
+
+| Cottesloe · Coffee cupboard | Kalamunda · Walk-in pantry |
+| --- | --- |
+| ![Sage cabinet with a recessed oak coffee station](coffee.webp) | ![Sunlit shelves and worktops beside a garden window](pantry.webp) |
+| Pocket doors keep the espresso setup close at hand. | Open shelves and a second work surface make space for baking. |
+
+### 04 — One kitchen, three ways
+
+The miniature room is built in JavaScript from Three.js meshes. Drag across it to orbit the camera. The near walls lower as the room turns, keeping the island in sight. Select the centre rotation label to return to the starting angle.
+
+| Layout | What changes |
+| --- | --- |
+| Seating | Three stools tuck under a projecting breakfast counter. |
+| Prep space | The stools give way to deep drawers, a wider worktop and a cutting board. |
+| Storage | Open island shelves and a tall pantry appear. |
+
+**Start my own plan** moves the same scene into the questionnaire. Choose a room size, priority and finish to update the model. Add a budget, timing and decision maker, then save the result as a plain-text file.
+
+![Close detail of the curved stone benchtop and timber island](stone.webp)
+
+## Run locally
+
+Download the repository ZIP, extract it and open `index.html` in a modern browser. Keep the files together. There is no build step, database, account or API key.
+
+For a local HTTP preview with Python 3, run the following commands.
+
+```sh
+git clone https://github.com/Djordje3002/AlderKitchens.git
+cd AlderKitchens
+python3 -m http.server 8080 --bind 127.0.0.1
+```
+
+Open [localhost on port 8080](http://127.0.0.1:8080). Any static host can serve the root directory.
+
+## How it works
+
+| File | Purpose |
+| --- | --- |
+| [index.html](index.html) | Semantic sections, navigation, inline icons and native dialogs |
+| [style.css](style.css) | Responsive layout, transitions, focus styles and reduced-motion rules |
+| [site.js](site.js) | Intro choreography, scroll reveals, gallery, local project data and brief export |
+| [kitchen.js](kitchen.js) | Procedural geometry, camera control, cutaway walls, light and shadows |
+| [three.min.js](three.min.js) | Local browser bundle of Three.js r188, loaded near the planner or on demand |
+| [alder.svg](alder.svg) and [grain.svg](grain.svg) | Arch mark and linework |
+| [ARTWORK.md](ARTWORK.md) | Generation prompts for the six WebP images |
+
+The renderer pauses when the model is offscreen or stationary. Pixel density is capped at 2×. Browsers without WebGL 2 show a photo preview and retain the questionnaire. Instrument Serif, DM Sans and Caveat load from Google Fonts when available, with system fallbacks.
+
+## Keyboard and motion
+
+- Press **Tab** to move through links and controls. **Escape** skips the intro or closes a dialog.
+- Use **←** and **→** with the project gallery or kitchen preview focused.
+- Enable **Reduce Motion** in your device settings to skip the intro and use immediate layout changes.
+
+## Adapting the demo
+
+1. Replace the sample phone link, project descriptions, review content, service area illustrations and generated imagery with approved business material. The map is schematic.
+2. Edit `services`, `projects`, `faqs` and `questions` in [site.js](site.js). Keep the answer indices aligned with the sizes, layouts and finishes in [kitchen.js](kitchen.js).
+3. Adjust the colour tokens in [style.css](style.css) and replace the SVG mark to adapt the brand.
+4. Test desktop, touch, keyboard, reduced-motion and WebGL fallback paths after changing the experience.
+
+**Privacy and bookings** — The form creates a text file in the browser. No enquiry is transmitted or stored on a server. The download includes the contact information entered. A real booking service needs a configured endpoint, server-side validation, a privacy notice and a verified delivery flow.
+
+## Credits
+
+Three.js is distributed under the [MIT licence](THREE-LICENSE.txt). The reference recording and its audio are excluded from this repository.

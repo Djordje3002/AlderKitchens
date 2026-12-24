@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alder Kitchens — Perth kitchen design & renovations</title>
+<meta name="description" content="Explore Perth kitchens, cabinetry and pantries. Rotate a kitchen in 3D, try three layouts and save your renovation brief.">
+<meta name="theme-color" content="#fcf6ed">
+<link rel="icon" href="alder.svg">
+<link rel="preload" href="perth.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=DM+Sans:wght@400;500;550;600;650&family=Caveat&display=swap" media="print" onload="this.media='all'">
+<script defer src="kitchen.js"></script>
+<script defer src="site.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="cube" viewBox="0 0 24 24"><path d="M12 2 22 7.5V17L12 22 2 17V7.5ZM2 7.5 12 13l10-5.5M12 13v9M7 5l10 5.5"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+<symbol id="call" viewBox="0 0 24 24"><path d="M7 3H4C1 3 3 11 8 16s13 7 13 4v-3l-5-3-3 2c-2-1-4-3-5-5l2-3Z"/></symbol>
+<symbol id="turn" viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 2 8M4 4v6h6"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+</defs></svg>
+<header><div class="wide bar">
+<a class="brand" href="#home" aria-label="Alder Kitchens home"><img src="alder.svg" alt=""><span>Alder<small>Kitchens</small></span></a>
+<nav id="nav"><a href="#services">Services</a><a href="#work">Our work</a><a href="#about">About us</a><a href="#areas">Service areas</a><a href="#faq">FAQs</a></nav>
+<a class="phone pill" href="tel:+61491570006" aria-label="Call 0491 570 006"><svg><use href="#call"/></svg>0491 570 006</a>
+<button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"></button>
+</div></header>
+<main id="home">
+<section class="hero wide">
+<a href="#reviews" class="rating"><b class="google">G</b> 5.0 <span class="stars" aria-label="five stars">★★★★★</span> Google reviews <svg class="ne"><use href="#arrow"/></svg></a>
+<h1>Perth kitchen design <em>&amp; renovations.</em></h1>
+<p>We design, make and install kitchens across Perth,<br> from the first pencil sketch to the last drawer handle.</p>
+<div class="actions"><button class="pill primary" data-plan><svg><use href="#cube"/></svg>Plan my kitchen in 3D</button><a class="pill" href="#work">View our work <svg class="down"><use href="#arrow"/></svg></a></div>
+<div id="panorama">
+<button data-service="1"><img src="perth.webp" alt="" fetchpriority="high"><span>Cabinetry <i>↗</i></span></button>
+<button data-service="0"><img src="perth.webp" alt="" fetchpriority="high"><span>Kitchen design <i>↗</i></span></button>
+<button data-service="2"><img src="perth.webp" alt="" fetchpriority="high"><span>Pantries <i>↗</i></span></button>
+</div>
+<div class="caption"><button id="replay"><svg><use href="#turn"/></svg>Replay intro</button><button data-area="0"><svg><use href="#pin"/></svg>Claremont, WA</button></div>
+</section>
+<section class="section center" id="services" data-reveal>
+<div class="kicker">Our services</div>
+<h2>From first sketch <em>to first breakfast.</em></h2>
+<div class="desk">
+<div class="samples"></div><div class="wood"></div><div class="pencil"></div><div class="rule"></div>
+<figure><img loading="lazy" src="sketch.webp" alt="Watercolour study of the Claremont kitchen"><figcaption>The sketch <b>● <span>●</span> ●</b></figcaption></figure>
+<figure><img loading="lazy" src="perth.webp" alt="The completed oak kitchen"><figcaption>The finished kitchen <span>↗</span></figcaption></figure>
+</div>
+<div class="switch" id="servicesList"><button aria-pressed="true">Design &amp; build</button><button>Cabinetry</button><button>Pantries</button></div>
+<p id="serviceText" aria-live="polite"></p><button class="textlink" id="included">What’s included? ↗</button>
+</section>
+<section class="section center" id="work" data-reveal>
+<div class="kicker">Our work</div><h2>Inside our <em>Perth kitchens.</em></h2>
+<div id="gallery" role="region" aria-label="Kitchen projects" tabindex="0"></div>
+<div id="dots"></div>
+<div id="reviews" aria-live="polite"></div>
+<button data-plan class="pill primary">I want something similar <svg class="ne"><use href="#arrow"/></svg></button>
+</section>
+<section class="wide chocolate" id="planner" data-reveal>
+<div class="copy"><div class="kicker">3D kitchen studio</div><h2>One kitchen,<br>three ways.</h2>
+<p>Pull up a stool, make more room to cook or give your pantry a whole wall. Try each layout in 3D.</p>
+<div class="switch" id="modes"><button aria-pressed="true">Seating</button><button>Prep space</button><button>Storage</button></div>
+<button class="pill light" data-plan>Start my own plan <svg class="ne"><use href="#arrow"/></svg></button></div>
+<div class="dock"><div id="model"><div class="stage" tabindex="0" aria-label="3D kitchen. Drag or use the left and right arrows to rotate."></div>
+<div class="rotate"><button aria-label="Rotate left" data-turn="-1"><svg><use href="#turn"/></svg></button><button id="reset" aria-label="Reset angle">Drag to rotate</button><button aria-label="Rotate right" data-turn="1"><svg><use href="#turn"/></svg></button></div></div></div>
+</section>
+<section class="section split" id="about" data-reveal><img src="studio.webp" loading="lazy" alt="Two designers reviewing kitchen plans and timber finishes"><div>
+<div class="kicker">About us</div><h2>At the table <em>with Alder.</em></h2>
+<p>Before we draw a single cabinet, we sit down with you. Who makes the coffee? Where do the school bags land? What gets in the way when two people cook?</p>
+<p>Those details shape our plans, from the first pencil lines to the height of the last shelf.</p>
+<button class="textlink" data-area="0">See our Claremont kitchen ↗</button></div></section>
+<section class="section split" id="areas" data-reveal><div>
+<div class="kicker">Service areas</div><h2>From the coast<br><em>to the Perth Hills.</em></h2>
+<p>We design and install kitchens across Perth. Select a suburb to explore a local project.</p>
+<div id="places"></div></div><div id="map" aria-label="Illustrated Perth service areas">
+<svg viewBox="0 0 500 320" preserveAspectRatio="none" aria-hidden="true"><defs>
+<pattern id="blocks" width="42" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(-23)"><path d="M0 0H42V26H0Z M10 0V26M21 0V26M32 0V26M0 12H42" fill="none" stroke="#fff7e7" stroke-width="1.2"/></pattern></defs>
+<rect width="500" height="320" fill="url(#blocks)"/>
+<path fill="#cbac87" opacity=".8" d="M428 0q-67 70-33 109t-44 99l-32 114h181V0Z"/>
+<path fill="none" stroke="#fffae9" stroke-width="4" d="M80 0q-8 125 66 148L85 320M176 0l20 120 80 200M52 220l138-102 310 21M70 320l146-174L310 0M128 297l153-76L445 0M499 283 349 156 231 122 112 0"/>
+<path fill="#b8c9ca" d="M0 0h58q-39 80-11 144t21 130l-24 46H0ZM35 277q55-20 76-63t74-32q43 11 54-43t54-68L320 0h-6l-26 66q-48 16-58 63t-65 32q-61-17-68 44t-62 67Z"/></svg>
+<strong>PERTH</strong></div></section>
+<section class="section split" id="faq" data-reveal><div><div class="kicker">FAQs</div><h2>Before we visit,<br><em>you might ask.</em></h2><button data-plan class="pill primary">Plan my kitchen <svg class="ne"><use href="#arrow"/></svg></button></div><div id="questions"></div></section>
+</main>
+<footer class="chocolate"><a href="#home" class="brand"><img src="alder.svg" alt=""><span>Alder<small>Kitchens</small></span></a><small>Perth, Western Australia · Design concept · Sample reviews</small><a href="#home">Back to top ↑</a></footer>
+<dialog id="info"><button class="close" aria-label="Close">×</button><img alt=""><article></article></dialog>
+<dialog id="brief"><div class="top"><button id="back">← Back</button><span>Request a site visit</span><button class="close" aria-label="Close">×</button></div>
+<div class="planning"><div class="dock"></div><article aria-live="polite"></article></div></dialog>
+<div id="intro" aria-hidden="true" class="chocolate"><div class="brand"><img src="alder.svg" alt=""><span>Alder<small>Kitchens</small></span></div></div>
+</body></html>
