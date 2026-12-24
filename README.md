@@ -4,6 +4,8 @@
 
 **An interactive kitchen design studio for Perth, Western Australia.** Explore an oak kitchen from the first watercolour sketch to the finished room, try three different island layouts in 3D and take a renovation brief away with you.
 
+![Orlo Kitchens homepage](https://github.com/user-attachments/assets/240047f3-467d-4d51-b8d2-f0ab36264e11)
+
 ![Courtyard House, a green and walnut kitchen overlooking the garden](courtyard.webp)
 
 ![Claremont kitchen with oak joinery, woven stools and brass tapware](perth.webp)
@@ -18,7 +20,7 @@ Two angled panels part along the edges of the Orlo mark. Use the arrow buttons o
 
 Start a brief from the opening bar. Choose any combination of project type, cabinet finish and budget. The planner carries these choices forward and skips those questions. You can also leave the fields empty and begin with **Plan in 3D**.
 
-### 02 — From first sketch to first breakfast
+### 02 — From sketch to kitchen
 
 A pair of overlapping prints shows the design and the finished room. Switch between **Design & build**, **Cabinetry** and **Pantries** to see different finishes and open the scope of each service.
 
@@ -35,6 +37,7 @@ Swipe through projects or use the arrows and dots. Select the centre image to re
 
 ### 04 — One kitchen, three ways
 
+![Orlo 3D planner](https://github.com/user-attachments/assets/9eb0e155-50e6-4495-9765-cb623b47b776)
 
 The miniature room is built in JavaScript from Three.js meshes. Drag across it to orbit the camera. The near walls lower as the room turns, keeping the island in sight. Select the centre rotation label to return to the starting angle.
 
