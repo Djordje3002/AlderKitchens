@@ -1,20 +1,20 @@
-# Orlo Kitchens
+# Orlo Kitchens · Interactive kitchen studio
 
-[**Open the live demo ↗**](https://djordje3002.github.io/AlderKitchens/)
+[**Visit the studio](https://djordje3002.github.io/AlderKitchens/) · [Open the 3D planner](https://djordje3002.github.io/AlderKitchens/#planner) · [Model code](kitchen.js) · [Run locally](#run-locally)
 
-**An interactive kitchen design studio for Perth, Western Australia.** Explore an oak kitchen from the first watercolour sketch to the finished room, try three different island layouts in 3D and take a renovation brief away with you.
+Rotate a kitchen and the nearest walls lower to keep the island visible. Switch from seating to prep space or storage, then export the design with a snapshot of the room. The Three.js model supports **36 combinations** across room size, layout and finish.
 
-![Orlo Kitchens homepage](https://github.com/user-attachments/assets/240047f3-467d-4d51-b8d2-f0ab36264e11)
+[![Orlo kitchen planner with the interactive island model](https://github.com/user-attachments/assets/9eb0e155-50e6-4495-9765-cb623b47b776)](https://djordje3002.github.io/AlderKitchens/#planner)
 
-![Courtyard House, a green and walnut kitchen overlooking the garden](courtyard.webp)
+**Try the cutaway.** Choose **Storage** and orbit toward the pantry. Change to **Prep space** without resetting the camera. The island geometry changes while you keep the same viewpoint.
 
-![Claremont kitchen with oak joinery, woven stools and brass tapware](perth.webp)
-
-Orlo is an independent front-end design study. A folded geometric mark, deep green joinery and citron accents tie the interface to the rooms. Projects, designers, reviews, contact details and pricing bands are illustrative. The project keeps its original GitHub address so existing links continue to work.
+The studio loads its 3D bundle near the planner or on demand. When WebGL 2 is unavailable, the questionnaire still works with a photo preview. Projects, designers, reviews and prices are fictional.
 
 ## Walk through the site
 
 ### 01 — Courtyard House
+
+![Orlo Kitchens homepage](https://github.com/user-attachments/assets/240047f3-467d-4d51-b8d2-f0ab36264e11)
 
 Two angled panels part along the edges of the Orlo mark. Use the arrow buttons or swipe through four full-screen photographs, then select a project title to open its story. The footer replays the intro.
 
@@ -24,7 +24,9 @@ Start a brief from the opening bar. Choose any combination of project type, cabi
 
 A pair of overlapping prints shows the design and the finished room. Switch between **Design & build**, **Cabinetry** and **Pantries** to see different finishes and open the scope of each service.
 
-![Ink and watercolour concept for the kitchen above](sketch.webp)
+| Concept sketch | Finished room |
+| --- | --- |
+| ![Watercolour kitchen concept](sketch.webp) | ![Claremont kitchen with oak joinery and woven stools](perth.webp) |
 
 ### 03 — Explore the details
 
@@ -36,8 +38,6 @@ Swipe through projects or use the arrows and dots. Select the centre image to re
 | Pocket doors keep the espresso setup close at hand. | Open shelves and a second work surface make space for baking. |
 
 ### 04 — One kitchen, three ways
-
-![Orlo 3D planner](https://github.com/user-attachments/assets/9eb0e155-50e6-4495-9765-cb623b47b776)
 
 The miniature room is built in JavaScript from Three.js meshes. Drag across it to orbit the camera. The near walls lower as the room turns, keeping the island in sight. Select the centre rotation label to return to the starting angle.
 
