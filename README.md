@@ -1,12 +1,16 @@
-# Orlo Kitchens · Interactive kitchen studio
+<h1 align="center">Orlo Kitchens</h1>
 
-[**Visit the studio](https://djordje3002.github.io/AlderKitchens/) · [Open the 3D planner](https://djordje3002.github.io/AlderKitchens/#planner) · [Model code](kitchen.js) · [Run locally](#run-locally)
+<p align="center">Orbit a kitchen as its walls lower to reveal the island. Compare 36 combinations of size, layout and finish.</p>
 
-Rotate a kitchen and the nearest walls lower to keep the island visible. Switch from seating to prep space or storage, then export the design with a snapshot of the room. The Three.js model supports **36 combinations** across room size, layout and finish.
+<p align="center"><a href="https://djordje3002.github.io/AlderKitchens/"><strong>Visit the studio ↗</strong></a> &nbsp; · &nbsp; Three.js · WebGL 2 · Product configuration</p>
 
 [![Orlo kitchen planner with the interactive island model](https://github.com/user-attachments/assets/9eb0e155-50e6-4495-9765-cb623b47b776)](https://djordje3002.github.io/AlderKitchens/#planner)
 
-**Try the cutaway.** Choose **Storage** and orbit toward the pantry. Change to **Prep space** without resetting the camera. The island geometry changes while you keep the same viewpoint.
+[Open the 3D planner](https://djordje3002.github.io/AlderKitchens/#planner) · [Model code](kitchen.js) · [Run locally](#run-locally)
+
+## Compare two layouts from one angle
+
+Choose **Storage** and orbit toward the pantry. Switch to **Prep space** without moving the camera. The island changes shape while the viewpoint stays fixed. Export the design to keep a snapshot with the room details.
 
 The studio loads its 3D bundle near the planner or on demand. When WebGL 2 is unavailable, the questionnaire still works with a photo preview. Projects, designers, reviews and prices are fictional.
 
@@ -99,3 +103,5 @@ The renderer pauses when the model is offscreen or stationary. Pixel density is 
 ## Credits
 
 The quick-start selectors and portable design brief adapt ideas from [Vela3D](https://github.com/Djordje3002/Vela3D). The sketch presentation was inspired by the kitchen studio reference from Arcline Solutions. Manrope is distributed under the [SIL Open Font License](Manrope-LICENSE.txt). Three.js is distributed under the [MIT licence](THREE-LICENSE.txt). The reference recording and its audio are excluded from this repository.
+
+[Visit the studio ↗](https://djordje3002.github.io/AlderKitchens/) · [More interactive projects](https://github.com/Djordje3002#03--creative-development--3d)
